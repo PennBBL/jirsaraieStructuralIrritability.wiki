@@ -5,25 +5,31 @@ Author: Robert Jirsaraie | Date: 01/18/2019 | Replicator: Antonia Kaczkurkin
 ### Timepont 1 Sample
 All baseline data was pulled from the PNC datafreeze using the [DataBaseline.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataBaseline.R) script. This script found the 144 subjects of interest, recoded variables for consistency, and created separate spreadsheets of their baseline psychometric data. Of these 144 subjects, 3 were excluded from the analyses due to image quality and 1 from missing clinical data to create a final TP1 sample of 140 subjects.
    
-Baseline: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Demo+Psych+DX+QA_20180531.rds`
+Path `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Demo+Psych+DX+QA_20180531.rds`
 
 ### Timepoint 2 Sample
 This project consisted of the first 144 participants that were recruited into the follow-up study (GRMPY). The [DataFollowUp.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataFollowUp.R) script pulled all data from Psycha1, created summary scores, and combined the demographic, clinical, and quality control data into a single spreadsheet. 3 subjects were excluded from analyses due to image quality resulting in a final TP2 sample of 141 subjects.
   
-Follow-up: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/follow-up/n141_Demo+Psych+DX+QA_20180724.rds`
+Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/follow-up/n141_Demo+Psych+DX+QA_20180724.rds`
 
 
 ### Longitudinal Sample
-The longitudinal sample consisted of 281 observations from both timepoints, as 6 T1-weighted images were excluded because of image quality and 1 due to missing clinical data. The 281 usable neuroimages were used to create the NMF raw values and loadings. To prepare the data for analyses, the [APR_Psychometrics.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/SampleSelection/APR_Psychometrics.R) script combined the psychometric data and the [APR_Neuroimaging.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/SampleSelection/APR_Neuroimaging.R) script calculated the annualized percent change in cortical thickness for the 137 participants that had usable data from both timepoints.
+The longitudinal sample consisted of 281 observations after applying exclusions from both timepoints. The resulting final sample consisted of 137 participants that had usable data between both timepoints. The [DataLongitudinal.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataLongitudinal.R) script combined the psychometric data from both timepoints, calculated new variables about the changes betweeen timepoints, and outputs the final spreadsheet.
          
-Psychometric File: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/n137_Rate_NMF/n137_Demo+ARI+QA_20180401.rds`
+Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/longitudinal/n137_Demo+Psych+DX+QA_20180531.rds`
 
 ### Statistical Harmonization of Neuroimaging Data
-This project consisted of the first 144 participants that were recruited into the follow-up study (GRMPY). The [DataFollowUp.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataFollowUp.R) script pulled all data from Psycha1, created summary scores, and combined the demographic, clinical, and quality control data into a single spreadsheet. 3 subjects were excluded from analyses due to image quality resulting in a final TP2 sample of 141 subjects.
-  
-Baseline: ``
-Follow-up:
+All T1-weighted images were processed through the XCP Pipeline [Version 5](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/AntsCT/struct_pipeline_20180222.dsn) using the AntsCT software. After completion of the Non-Negative Matrix Factorization the output values were further processed through the [ComBat Algorithm](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/ComBat/NMFrunHarmonization.R) to remove variance introduced by different scanners between both timepoints. Harmonization was computed while controling for age, sex, and irritability.
 
+TP1 Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Nmf24BasesCT_COMBAT_TP1.csv`
+
+TP2 Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/follow-up/n141_Nmf24BasesCT_COMBAT_TP2.csv`
+
+### Calculation of the Annualized Percent Changes within NMF Networks
+
+The ComBat-corrected NMF values of all 24 networks were entered into the [CalcRateCT.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/CalcRateCT.R) script to calculate the rate of change between the two timepoints.
+
+Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/longitudinal/n137_Nmf24BasesCT_COMBAT_Rate.csv`
 # Non-Negative Matrix Factorization Loadings
 
 ### Preprocessing on CfN
