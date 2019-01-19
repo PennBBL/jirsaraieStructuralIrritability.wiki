@@ -3,27 +3,22 @@ Author: Robert Jirsaraie | Date: 01/18/2019 | Replicator: Antonia Kaczkurkin
 # Replication of Sample Selection
 
 ### Timepont 1 Sample
-All baseline data was pulled from the PNC datafreeze using the [DataBaseline.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataBaseline.R) script. This script found the 144 subjects of interest, recoded variables for consistency, and created separate spreadsheets of their baseline psychometric data. Of these 144 subjects, 3 were excluded from the analyses due to image quality and 1 from missing clinical data to create a final TP1 sample of 140 subjects.
-   
-Path `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Demo+Psych+DX+QA_20180531.rds`
+All baseline data was pulled from the PNC datafreeze using the [DataBaseline.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataBaseline.R) script. This script found the 144 subjects of interest, recoded variables for consistency, and created separate spreadsheets of their baseline psychometric data. Of the 144 subjects, 3 were excluded from the analyses due to image quality and 1 from missing clinical data to create a final TP1 sample of 140 subjects.
+`/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Demo+Psych+DX+QA_20180531.rds`
 
 ### Timepoint 2 Sample
 This project consisted of the first 144 participants that were recruited into the follow-up study (GRMPY). The [DataFollowUp.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataFollowUp.R) script pulled all data from Psycha1, created summary scores, and combined the demographic, clinical, and quality control data into a single spreadsheet. 3 subjects were excluded from analyses due to image quality resulting in a final TP2 sample of 141 subjects.
-  
-Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/follow-up/n141_Demo+Psych+DX+QA_20180724.rds`
+`/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/follow-up/n141_Demo+Psych+DX+QA_20180724.rds`
 
 
 ### Longitudinal Sample
 The longitudinal sample consisted of 281 observations after applying exclusions from both timepoints. The resulting final sample consisted of 137 participants that had usable data between both timepoints. The [DataLongitudinal.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataLongitudinal.R) script combined the psychometric data from both timepoints, calculated new variables about the changes betweeen timepoints, and outputs the final spreadsheet.
-         
-Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/longitudinal/n137_Demo+Psych+DX+QA_20180531.rds`
+`/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/longitudinal/n137_Demo+Psych+DX+QA_20180531.rds`
 
 ### Statistical Harmonization of Neuroimaging Data
 All T1-weighted images were processed through the XCP Pipeline [Version 5](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/AntsCT/struct_pipeline_20180222.dsn) using the AntsCT software. After completion of the Non-Negative Matrix Factorization the output values were further processed through the [ComBat Algorithm](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/ComBat/NMFrunHarmonization.R) to remove variance introduced by different scanners between both timepoints. Harmonization was computed while controling for age, sex, and irritability.
-
-TP1 Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Nmf24BasesCT_COMBAT_TP1.csv`
-
-TP2 Path: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/follow-up/n141_Nmf24BasesCT_COMBAT_TP2.csv`
+TP1: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Nmf24BasesCT_COMBAT_TP1.csv`
+TP2: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/follow-up/n141_Nmf24BasesCT_COMBAT_TP2.csv`
 
 ### Calculation of the Annualized Percent Changes within NMF Networks
 
