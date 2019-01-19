@@ -1,24 +1,28 @@
-Author: Robert Jirsaraie | Date: 06/12/2018 | Replicator: Antonia Kaczkurkin
+Author: Robert Jirsaraie | Date: 01/18/2019 | Replicator: Antonia Kaczkurkin
 
 # Replication of Sample Selection
 
-### Timepont 1 Sample (TP1)
-All data for TP1 sample was pulled from the PNC datafreeze using the [TP1_AllData.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/SampleSelection/TP1_AllData.R) script. This script found the 144 subjects of interest, recoded variables for consistency, and created separate spreadsheets of their baseline neuroimaging and psychometric data. Of these 144 subjects, 3 were excluded from the analyses due to image quality and 1 from missing clinical data to create a final TP1 sample of 140 subjects.
+### Timepont 1 Sample
+All baseline data was pulled from the PNC datafreeze using the [DataBaseline.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataBaseline.R) script. This script found the 144 subjects of interest, recoded variables for consistency, and created separate spreadsheets of their baseline psychometric data. Of these 144 subjects, 3 were excluded from the analyses due to image quality and 1 from missing clinical data to create a final TP1 sample of 140 subjects.
+   
+Baseline: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Demo+Psych+DX+QA_20180531.rds`
 
-Neuroimaging File: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/n140_TP1_NMF/n140_Nmf24BasesCT_COMBAT_TP1.csv`    
-Psychometric File: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/n140_TP1_NMF/n140_ARI+DEMO+QA_20180531.rds`
+### Timepoint 2 Sample
+This project consisted of the first 144 participants that were recruited into the follow-up study (GRMPY). The [DataFollowUp.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataFollowUp.R) script pulled all data from Psycha1, created summary scores, and combined the demographic, clinical, and quality control data into a single spreadsheet. 3 subjects were excluded from analyses due to image quality resulting in a final TP2 sample of 141 subjects.
+  
+Follow-up: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/follow-up/n141_Demo+Psych+DX+QA_20180724.rds`
 
-### Timepoint 2 Sample (TP2)
-The TP2 sample consisted of the first 144 participants that were recruited into the follow-up study (GRMPY). All subjects had a T1-weighted scan that was processed in the same cohort through the XCP pipeline (version 5), and R.J.J. completed quality assurance ratings of each image. The [TP2_Psychometrics.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/SampleSelection/TP2_Psychometrics.R) script pulled all demographic and clinical data from Psycha1, created summary scores, and combined the demographic, clinical, and quality control data into a single spreadsheet. 3 subjects were excluded from analyses due to image quality resulting in a final TP2 sample of 141 subjects.
-
-Neuroimaging File: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/n141_TP2_NMF/n141_Nmf24BasesCT_COMBAT_TP2.csv`  
-Psychometric File: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/n141_TP2_NMF/n141_Demo+ARI+QA_20180322.rds`
 
 ### Longitudinal Sample
 The longitudinal sample consisted of 281 observations from both timepoints, as 6 T1-weighted images were excluded because of image quality and 1 due to missing clinical data. The 281 usable neuroimages were used to create the NMF raw values and loadings. To prepare the data for analyses, the [APR_Psychometrics.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/SampleSelection/APR_Psychometrics.R) script combined the psychometric data and the [APR_Neuroimaging.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/SampleSelection/APR_Neuroimaging.R) script calculated the annualized percent change in cortical thickness for the 137 participants that had usable data from both timepoints.
-
-Neuroimaging File: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/n137_Rate_NMF/n137_Nmf24BasesCT_COMBAT_Rate.csv`         
+         
 Psychometric File: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/n137_Rate_NMF/n137_Demo+ARI+QA_20180401.rds`
+
+### Statistical Harmonization of Neuroimaging Data
+This project consisted of the first 144 participants that were recruited into the follow-up study (GRMPY). The [DataFollowUp.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataFollowUp.R) script pulled all data from Psycha1, created summary scores, and combined the demographic, clinical, and quality control data into a single spreadsheet. 3 subjects were excluded from analyses due to image quality resulting in a final TP2 sample of 141 subjects.
+  
+Baseline: ``
+Follow-up:
 
 # Non-Negative Matrix Factorization Loadings
 
