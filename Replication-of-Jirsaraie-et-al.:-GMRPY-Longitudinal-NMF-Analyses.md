@@ -72,9 +72,9 @@ All Cross-sectional analyses were analyzed with generalized additive models. The
 
 TP2 Cross-sectional Findings: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/output/FINAL/follow-up/n141_rds_n141_Demo+Psych+DX+QA_20180724_inclusion_t1Exclude_ROI_n141_Nmf24BasesCT_COMBAT_TP2/gam_formula_sScanAgeYearsk4_sex_rating_ari_log_coefficients.csv`
 
-# Longitudinal Annual Percent Change Analyses
+# Longitudinal Analyses on Annual Percent Changes
 
 Similar to the cross-sectional analyses, the annual percent changes in NMF networks were always the response variables and the predictors included a penalized spline of baseline age (k=4), irritability (log(ARI+1)), and the average quality rating of both T1-weighted images for each subject. The [Analyze_ARI.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Analysis_Rate/Analyze_ARI.R) script analyzed the main effects from the longitudinal analyses, and additional scripts were used to compute the sensitivity and moderation analyses which can be found in the [Analysis_Rate](https://github.com/PennBBL/jirsaraieStructuralIrritability/tree/master/Analysis_Rate) directory.
 
-APC Longitudinal Findings: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/output/FINAL/longitudinal/n137_rds_n137_Demo+Psych+DX+QA_20180531_inclusion_DeltaT1Exclude_ROI_n137_Nmf24BasesCT_COMBAT_Rate/gam_formula_sTP1_ageAtScan1k4_TP2_sex_DeltaQA_TP2_ari_log_coefficients.csv`
+Longitudinal Findings: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/output/FINAL/longitudinal/n137_rds_n137_Demo+Psych+DX+QA_20180531_inclusion_DeltaT1Exclude_ROI_n137_Nmf24BasesCT_COMBAT_Rate/gam_formula_sTP1_ageAtScan1k4_TP2_sex_DeltaQA_TP2_ari_log_coefficients.csv`
 
