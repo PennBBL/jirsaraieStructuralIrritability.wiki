@@ -3,7 +3,7 @@ Author: Robert Jirsaraie | Date: 01/18/2019 | Replicator: Antonia Kaczkurkin
 # Replication of Sample Selection
 
 ### Timepont 1 Sample
-All baseline data was pulled from the PNC datafreeze using the [DataBaseline.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataBaseline.R) script. This script found the 144 subjects of interest, recoded variables for consistency, and created separate spreadsheets of their baseline psychometric data. Of the 144 subjects, 3 were excluded from the analyses due to image quality and 1 from missing clinical data to create a final TP1 sample of 140 subjects.
+All baseline data was pulled from the PNC datafreeze using the [DataBaseline.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Sample/DataBaseline.R) script. This script found the 144 subjects of interest (these are the first 144 subjects who completed the GRMPY study), recoded variables for consistency, and created separate spreadsheets of their baseline psychometric data. Of the 144 subjects, 3 were excluded from the analyses due to image quality and 1 from missing clinical data to create a final TP1 sample of 140 subjects.
 `/data/jux/BBL/projects/jirsaraieStructuralIrrit/data/processedData/baseline/n140_Demo+Psych+DX+QA_20180531.rds`
 
 ### Timepoint 2 Sample
