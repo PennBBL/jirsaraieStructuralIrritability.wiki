@@ -72,7 +72,7 @@ All Cross-sectional analyses were analyzed with generalized additive models. The
 
 TP1 Cross-sectional Findings: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/output/FINAL/baseline/n140_rds_n140_Demo+Psych+DX+QA_20180531_inclusion_t1Exclude_ROI_n140_Nmf24BasesCT_COMBAT_TP1/gam_formula_sageAtScan1k4_sex_averageManualRating_ari_log_FOLLOWUP_coefficients.csv`
 
-Similarity, Main effects at follow-up were analyzed using the [Analyze_ARI_Followup.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Analysis_TP2/Analyze_ARI_Followup.R) script, and additional scripts that ran the sensitivity and moderation analyses can be found in the [Analysis_TP2](https://github.com/PennBBL/jirsaraieStructuralIrritability/tree/master/Analysis_TP2) directory.
+Similarity, main effects at follow-up were analyzed using the [Analyze_ARI_Followup.R](https://github.com/PennBBL/jirsaraieStructuralIrritability/blob/master/Analysis_TP2/Analyze_ARI_Followup.R) script, and additional scripts that ran the sensitivity and moderation analyses can be found in the [Analysis_TP2](https://github.com/PennBBL/jirsaraieStructuralIrritability/tree/master/Analysis_TP2) directory.
 
 TP2 Cross-sectional Findings: `/data/jux/BBL/projects/jirsaraieStructuralIrrit/output/FINAL/follow-up/n141_rds_n141_Demo+Psych+DX+QA_20180724_inclusion_t1Exclude_ROI_n141_Nmf24BasesCT_COMBAT_TP2/gam_formula_sScanAgeYearsk4_sex_rating_ari_log_coefficients.csv`
 
